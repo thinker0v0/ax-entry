@@ -10,6 +10,10 @@ Curated collection of entry signals, indicators, and alpha factors for the AX au
 | `02_github_repos.md` | 15 repos, 37+ | GitHub indicator libraries and entry signal implementations |
 | `03_price_action_entries.md` | 28 | Quantified price action patterns (breakout, mean-reversion, momentum, statistical) |
 | `04_academic_alphas.md` | 32 | Academic alpha factors (WorldQuant 101, TSMOM, regime detection, intermarket) |
+| `05_quant_strategies.md` | 25 | Proven composite strategies (Freqtrade, QuantConnect, TradingView, prop desk) |
+| `06_ml_features.md` | 25 | ML-derived features as signals (tsfresh, Catch22, wavelets, PCA, anomaly detection) |
+| `07_fx_gold_specific.md` | 25 | FX/gold market microstructure (sessions, fix times, correlation, carry, baskets) |
+| `08_ehlers_dsp.md` | 20+ | John Ehlers DSP indicators with implementation-ready formulas |
 
 ## Key Constraints
 
